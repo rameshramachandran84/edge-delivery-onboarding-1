@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/rameshramachandran84/edge-delivery-onboarding-1/
+    type: markup
+
+folders:
+  /products/: /products/default
